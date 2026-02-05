@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FlashZone Arcade</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="scanlines"></div>
+    <header class="hero">
+      <p class="badge">2006 ruhu • Tarayıcıda</p>
+      <h1>🕹️ FlashZone Arcade</h1>
+      <p>
+        Eski Flash siteleri gibi: neon paneller, yükleme hissi ve bir sürü arcade mini oyun.
+      </p>
+    </header>
+
+    <main class="layout">
+      <aside class="library card">
+        <h2>Oyun Kütüphanesi</h2>
+        <p class="muted">Bir oyun seç, "Flash Player" ekranında hemen oyna.</p>
+        <div id="game-list" class="game-list"></div>
+      </aside>
+
+      <section class="player card">
+        <div class="player-top">
+          <h2 id="game-title">Oyun seçilmedi</h2>
+          <button id="new-run">Yeniden Başlat</button>
+        </div>
+
+        <div class="fake-frame">
+          <div class="frame-bar">
+            <span>Adobe Flash Player 10</span>
+            <span class="lights">● ● ●</span>
+          </div>
+          <div class="loading">
+            <div id="loading-fill"></div>
+          </div>
+          <p id="game-tagline" class="muted">Soldan bir oyun seçerek başlayın.</p>
+          <div id="game-area" class="game-area"></div>
+        </div>
+
+        <div class="hud">
+          <p><strong>Skor:</strong> <span id="score">0</span></p>
+          <p><strong>Can:</strong> <span id="lives">3</span></p>
+          <p><strong>Süre:</strong> <span id="timer">0</span></p>
+          <p><strong>Durum:</strong> <span id="status">Hazır</span></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <small>FlashZone Arcade • Tamamen istemci tarafı • Kurulum gerektirmez</small>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
